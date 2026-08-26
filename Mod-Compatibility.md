@@ -1,9 +1,10 @@
 # Mod compatibility
-### Below is a list of mods and their current compatibility states.
-##### Some mods might be un-portable due to the fact they do not provide source code or are based on the old, non-xash SDK.
-### Do you have a mod you created/mod you adapted and want it  featured here? Let me know in the [discussion](https://github.com/boofiboi/xash-rt/discussions) thread for it.
+Below is a list of mods and their current compatibility states.
+Some mods might be un-portable due to the fact they do not provide source code or are based on the old, non-xash SDK.
 
-### Want to adapt a mod but dont know where/how to start? Read the [quick start](PLACEHOLDER) guide.
+Do you have a mod you created/mod you adapted and want it  featured here? Let me know in the [discussion](https://github.com/boofiboi/xash-rt/discussions) thread for it.
+
+Want to adapt a mod but dont know where/how to start? Read the [quick start](PLACEHOLDER) guide.
 
 ---
 
