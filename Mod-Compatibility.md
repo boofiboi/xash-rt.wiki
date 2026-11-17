@@ -15,21 +15,19 @@ Want to adapt a mod but dont know where/how to start? Read the [quick start](PLA
 	- Created by original maintainer [sultim-t](https://github.com/sultim-t/)
 ### Half-Life: Blue Shift
 - ✅Playable from start to end
-- 🔳There currently exists a soft-lock in the first map of the "Duty Calls" chapter, where the door that opens when you destroy the power box does not actually open (Presumably broken due to map editing)
-- ❎`func_illusionary` entities appear opaque instead of see through - will need to be fixed in RTGL1 so no map editing is required.
+- ✅There currently exists a soft-lock in the first map of the "Duty Calls" chapter, where the door that opens when you destroy the power box does not actually open (Presumably broken due to map editing)
+- ✅`func_illusionary` entities appear opaque instead of see through - will need to be fixed in RTGL1 so no map editing is required.
 	- Created by [me](https://github.com/boofiboi)
 ### Half-Life: Opposing Force
-- 🔳Incompatible/No work has started.
+- 🔳 Work in progress
 ### Counter-Strike 1.6
 - 🔳Semi-compatible
 	- Requires compilation of [cs16-client](https://github.com/Velaron/cs16-client)
 	- Maps are not adapted.
 	- Custom maps from servers will also always have missing adaptations, considering there is so many community made maps out there this will have to be done by the individual trying to play those maps.
-
-### Crack-Life: Campaign
-- ✅Playable from start to end without any major bugs/glitches.
-- ✅x64 DLLs and RT files ship in `clcampaign_rt_files.zip`
-	- Created by [me](https://github.com/boofiboi)
+### Thrill-EX
+- ✅ Source available from [this repository](https://github.com/fiddler128/thrill)
+- ❎Uses the oldschool goldsource SDK
 ### Deathmatch classic
 - 🔳Incompatible/No work has started.
 ### Day of Defeat
